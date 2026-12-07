@@ -11,8 +11,9 @@ To  make a new todo:
 
 # Rules (For Developers)
 ## 1. Naming Scheme
-1. Use `chamelCase` for varible names
+1. Use `sanke_case` for varible names
 2. Use `PascalCase` for files/folder names
+3. Use `SCREAMING_SNAKE_CASE` for enums
 
 [//]: # (This part is taken from https://stackpractices.com/docs/contributing-guide/ and edited)
 ## 2. Pull Request Process
