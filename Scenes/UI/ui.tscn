@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://cagu5hpemq70x"]
+
+[node name="UI" type="Control" unique_id=1672390876]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=2107391657]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.9
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+metadata/_edit_use_anchors_ = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=96049565]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Button2" type="Button" parent="MarginContainer/HBoxContainer" unique_id=587140335]
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer/Button2" unique_id=1292996693]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = -5.0
+anchor_right = 1.0
+offset_bottom = -10.0
+
+[node name="Button" type="Button" parent="MarginContainer/HBoxContainer" unique_id=940649078]
+custom_minimum_size = Vector2(80, 40)
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
