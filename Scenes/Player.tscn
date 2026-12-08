@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://4gtb0bvfan3l"]
+
+[ext_resource type="Script" uid="uid://b8tml1eiwrono" path="res://Scripts/Player.gd" id="1_kyqiw"]
+[ext_resource type="Texture2D" uid="uid://dtarkx77rfvr0" path="res://Assets/icon.svg" id="2_gntrk"]
+[ext_resource type="PackedScene" uid="uid://co6pijyukdcdx" path="res://Scenes/level.tscn" id="3_gntrk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bhunq"]
+size = Vector2(44, 36)
+
+[node name="Node2D" type="Node2D" unique_id=47118919]
+position = Vector2(370, 242.00003)
+scale = Vector2(0.375, 0.3125)
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=2112294168]
+position = Vector2(558, 160)
+script = ExtResource("1_kyqiw")
+
+[node name="Icon" type="Sprite2D" parent="Player" unique_id=370037069]
+scale = Vector2(0.375, 0.3125)
+texture = ExtResource("2_gntrk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1517157006]
+shape = SubResource("RectangleShape2D_bhunq")
+
+[node name="Level" parent="." unique_id=628668976 instance=ExtResource("3_gntrk")]
+position = Vector2(547, 220.00002)
+scale = Vector2(1, 1.0000001)
