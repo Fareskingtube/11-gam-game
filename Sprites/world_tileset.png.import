@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://wsnwb6rn1peh"
-path="res://.godot/imported/pngegg.png-b8a1f6c880140650beea94a6f45494c4.ctex"
+uid="uid://cc3l4riifn2we"
+path="res://.godot/imported/world_tileset.png-f3f3022124d4cc91277f10edddea5297.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Sprites/pngegg.png"
-dest_files=["res://.godot/imported/pngegg.png-b8a1f6c880140650beea94a6f45494c4.ctex"]
+source_file="res://Sprites/world_tileset.png"
+dest_files=["res://.godot/imported/world_tileset.png-f3f3022124d4cc91277f10edddea5297.ctex"]
 
 [params]
 

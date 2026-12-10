@@ -1,16 +1,16 @@
-extends Sprite2D
+extends Node2D
 
-@onready var main = get_tree().get_root().get_node("Main")
-@onready var bullet = load("res://Scenes/bullet.tscn")
+@export var bullet_scene: PackedScene
+@onready var muzzle: = $Muzzle
 
 func _process(delta: float) -> void:
+	
 	if Input.is_action_just_pressed("shoot"):
 		shoot()
 
-
 func shoot() -> void:
-	var instance = bullet.instantiate()
-	instance.dir = rotation
-	instance.spawnpos = global_position
-	instance.spawnrot = rotation
-	get_tree().current_scene.add_child.call_deferred(instance)
+	var bullet: Node2D = bullet_scene.instantiate()
+	get_tree().current_scene.add_child(bullet)
+	bullet.global_transform = muzzle.global_transform
+	
+	

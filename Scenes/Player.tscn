@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://4gtb0bvfan3l"]
 
-[ext_resource type="Script" uid="uid://b8tml1eiwrono" path="res://Scripts/Player.gd" id="1_kyqiw"]
-[ext_resource type="Texture2D" uid="uid://dtarkx77rfvr0" path="res://Assets/icon.svg" id="2_gntrk"]
+[ext_resource type="Script" path="res://Scripts/Player.gd" id="1_kyqiw"]
+[ext_resource type="Texture2D" uid="uid://dtarkx77rfvr0" path="res://Sprites/icon.svg" id="2_gntrk"]
 [ext_resource type="PackedScene" uid="uid://co6pijyukdcdx" path="res://Scenes/level.tscn" id="3_gntrk"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_bhunq"]

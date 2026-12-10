@@ -1,16 +1,21 @@
 [gd_scene format=3 uid="uid://do41qhlbf7kyx"]
 
-[ext_resource type="Texture2D" uid="uid://wsnwb6rn1peh" path="res://Assets/Sprites/pngegg.png" id="1_nxj5y"]
+[ext_resource type="Texture2D" uid="uid://wsnwb6rn1peh" path="res://Sprites/pngegg.png" id="1_nxj5y"]
 [ext_resource type="Script" uid="uid://ygb3fvs277ub" path="res://Scripts/gun.gd" id="2_oqrbh"]
+[ext_resource type="PackedScene" uid="uid://dv7a1wkolja5q" path="res://Scenes/bullet.tscn" id="2_t6ynv"]
 
-[node name="Main" type="Node2D" unique_id=13795192]
+[node name="Game Place Holder" type="Node2D" unique_id=13795192]
 position = Vector2(550, 287)
 
-[node name="Gun" type="Sprite2D" parent="." unique_id=864397454]
-position = Vector2(66.00001, 0)
+[node name="Gun" type="Node2D" parent="." unique_id=1762788722]
+script = ExtResource("2_oqrbh")
+bullet_scene = ExtResource("2_t6ynv")
+
+[node name="Muzzle" type="Marker2D" parent="Gun" unique_id=179567385]
+position = Vector2(150, -16)
+scale = Vector2(0.21666667, 0.15666667)
+
+[node name="Sprite2D" type="Sprite2D" parent="Gun" unique_id=864397454]
+position = Vector2(66, 0)
 scale = Vector2(0.21666667, 0.15666667)
 texture = ExtResource("1_nxj5y")
-script = ExtResource("2_oqrbh")
-
-[node name="Marker2D" type="Marker2D" parent="Gun" unique_id=179567385]
-position = Vector2(258.46152, -89.36171)
