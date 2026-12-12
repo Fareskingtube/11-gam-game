@@ -1,27 +1,22 @@
 [gd_scene format=3 uid="uid://4gtb0bvfan3l"]
 
-[ext_resource type="Script" uid="uid://b8tml1eiwrono" path="res://Scripts/Player.gd" id="1_kyqiw"]
-[ext_resource type="Texture2D" uid="uid://dtarkx77rfvr0" path="res://Assets/icon.svg" id="2_gntrk"]
-[ext_resource type="PackedScene" uid="uid://co6pijyukdcdx" path="res://Scenes/level.tscn" id="3_gntrk"]
+[ext_resource type="PackedScene" uid="uid://bdoff8chowl7a" path="res://Scenes/Characters/player.tscn" id="1_cvnsp"]
+[ext_resource type="Texture2D" uid="uid://dggj04sr2snxp" path="res://icon.svg" id="2_6t5aa"]
+[ext_resource type="Script" uid="uid://b8tml1eiwrono" path="res://Scripts/Player.gd" id="2_vgqql"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_bhunq"]
-size = Vector2(44, 36)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vgqql"]
+size = Vector2(16, 18)
 
-[node name="Node2D" type="Node2D" unique_id=47118919]
-position = Vector2(370, 242.00003)
-scale = Vector2(0.375, 0.3125)
+[node name="Player" unique_id=1730205897 instance=ExtResource("1_cvnsp")]
+script = ExtResource("2_vgqql")
 
-[node name="Player" type="CharacterBody2D" parent="." unique_id=2112294168]
-position = Vector2(558, 160)
-script = ExtResource("1_kyqiw")
+[node name="Icon" type="Sprite2D" parent="." index="0" unique_id=2022895361]
+position = Vector2(-0.99999994, 1.6940659e-21)
+scale = Vector2(0.15625, 0.171875)
+texture = ExtResource("2_6t5aa")
 
-[node name="Icon" type="Sprite2D" parent="Player" unique_id=370037069]
-scale = Vector2(0.375, 0.3125)
-texture = ExtResource("2_gntrk")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." index="1" unique_id=621579602]
+shape = SubResource("RectangleShape2D_vgqql")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1517157006]
-shape = SubResource("RectangleShape2D_bhunq")
-
-[node name="Level" parent="." unique_id=628668976 instance=ExtResource("3_gntrk")]
-position = Vector2(547, 220.00002)
-scale = Vector2(1, 1.0000001)
+[node name="Camera2D" type="Camera2D" parent="." index="2" unique_id=1147082639]
+position = Vector2(0, -1)
