@@ -1,6 +1,6 @@
 extends Area2D
 
-@export var SPEED = 1000
+@export var SPEED = 5000
  
 var dir: float
 var spawnpos: Vector2
